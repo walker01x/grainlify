@@ -30,6 +30,8 @@ import re
 import sys
 from pathlib import Path
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 
 # Both deployable source trees are scanned by default.
